@@ -19,7 +19,24 @@ const Navbar = ({ setShowLogin }) => {
   return (
     <div className="navbar">
       <Link to="/">
-        <img src={assets.logo} alt="" className="logo" />
+        {/* 
+         */}
+         <div style={{
+  fontFamily: '"Pacifico", cursive, system-ui',
+  fontSize: '48px',
+  fontWeight: '700',
+  background: 'linear-gradient(135deg, #FF6B6B 0%, #FF8E53 50%, #FFA07A 100%)',
+  WebkitBackgroundClip: 'text',
+  WebkitTextFillColor: 'transparent',
+  backgroundClip: 'text',
+  letterSpacing: '1px',
+  textShadow: '2px 2px 4px rgba(0,0,0,0.1)',
+  display: 'inline-block',
+  padding: '10px 20px',
+  position: 'relative'
+}}>
+  🍽️ LocalBites
+</div>
       </Link>
       <ul className="navbar-menu">
         <Link
